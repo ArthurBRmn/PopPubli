@@ -1,5 +1,0 @@
-Coloque nesta pasta imagens dos trabalhos que deseja mostrar no portfólio.
-
-Os projetos Driim do Corte e BrazEdu já estão publicados na seção Projetos, com capa e link para o PDF completo.
-
-Para adicionar outros trabalhos, coloque aqui o PDF e uma imagem de capa, depois crie um cartão na seção Projetos em index.html. Evite publicar trabalhos de clientes sem autorização.
