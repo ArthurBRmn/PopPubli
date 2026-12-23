@@ -1,0 +1,9 @@
+Coloque nesta pasta os arquivos PDF ou imagens dos seus certificados.
+
+Para cada certificado que quiser mostrar no site:
+1. Copie o arquivo para esta pasta.
+2. No index.html, localize a seção com id="certificados".
+3. Troque "Nome do curso", "Instituição · Ano" e o texto de orientação pelos dados corretos.
+4. Se quiser que o visitante abra o documento, transforme o cartão em um link para certificados/nome-do-arquivo.pdf.
+
+Os cartões da página são exemplos prontos para preencher. Nenhum certificado foi incluído ainda.
